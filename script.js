@@ -811,59 +811,37 @@ description.textContent = variants[index].description;
    05.3 / ПАНОРАМА 360°
 ======================================== */
 
-(() => {
+/* ========================================
+   05.3 / ПАНОРАМА 360°
+======================================== */
 
+(() => {
     const container = document.querySelector('#panorama-viewer');
 
     if (!container) return;
 
-    const observer = new IntersectionObserver(entries => {
+    if (typeof pannellum === 'undefined') {
+        container.textContent = 'Не удалось загрузить панораму.';
+        return;
+    }
 
-        if (!entries[0].isIntersecting) return;
-
-        if (typeof pannellum === 'undefined') {
-            container.textContent = 'Не удалось загрузить панораму.';
-            observer.disconnect();
-            return;
-        }
-
-        pannellum.viewer('panorama-viewer', {
-
-            type: 'equirectangular',
-
-            panorama: 'assets/panoramas/test-360.webp',
-
-            autoLoad: true,
-
-            showControls: true,
-            showZoomCtrl: true,
-            showFullscreenCtrl: true,
-
-            mouseZoom: false,
-
-            draggable: true,
-
-            compass: false,
-
-            hfov: 100,
-            minHfov: 50,
-            maxHfov: 120,
-
-            pitch: 0,
-            yaw: 0,
-
-            autoRotate: 0
-
-        });
-
-        observer.disconnect();
-
-    }, {
-        rootMargin: '300px'
+    pannellum.viewer('panorama-viewer', {
+        type: 'equirectangular',
+        panorama: 'assets/panoramas/test-360.webp',
+        autoLoad: true,
+        showControls: true,
+        showZoomCtrl: true,
+        showFullscreenCtrl: true,
+        mouseZoom: false,
+        draggable: true,
+        compass: false,
+        hfov: 100,
+        minHfov: 50,
+        maxHfov: 120,
+        pitch: 0,
+        yaw: 0,
+        autoRotate: 0
     });
-
-    observer.observe(container);
-
 })();
 document.addEventListener('click', event => {
 
