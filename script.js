@@ -876,3 +876,88 @@ document.addEventListener('click', event => {
     }
 
 });
+/* ========================================
+   ОПТИМИЗАЦИЯ / ПРЕДЗАГРУЗКА ГАЛЕРЕЙ
+======================================== */
+
+(() => {
+    const loaded = new Set();
+
+    function preload(src) {
+        if (!src || loaded.has(src)) return;
+
+        if (navigator.connection?.saveData) return;
+
+        loaded.add(src);
+
+        const img = new Image();
+        img.fetchPriority = 'low';
+        img.decoding = 'async';
+
+        img.onerror = () => loaded.delete(src);
+        img.src = src;
+    }
+
+    const views = Array.from({ length: 10 }, (_, i) =>
+        i === 4
+            ? 'assets/variants/render-05-01.webp'
+            : `assets/renders/render-${String(i + 1).padStart(2, '0')}.webp`
+    );
+
+    const variants = Array.from({ length: 5 }, (_, i) =>
+        `assets/variants/render-05-${String(i + 1).padStart(2, '0')}.webp`
+    );
+
+    function getGallery(image) {
+        const src = image.getAttribute('src');
+
+        if (image.id === 'reference-image') {
+            const folder = src.split('/')[2];
+
+            return Array.from({ length: 6 }, (_, i) =>
+                `assets/references/${folder}/${folder}-${String(i + 1).padStart(2, '0')}.webp`
+            );
+        }
+
+        return image.id === 'viewpoints-image'
+            ? views
+            : variants;
+    }
+
+    function preloadNeighbors(image) {
+        const gallery = getGallery(image);
+        const index = gallery.indexOf(image.getAttribute('src'));
+
+        if (index < 0) return;
+
+        preload(gallery[(index + 1) % gallery.length]);
+        preload(gallery[(index - 1 + gallery.length) % gallery.length]);
+    }
+
+    if (!('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+
+            const image = entry.target;
+
+            preloadNeighbors(image);
+
+            new MutationObserver(() => {
+                preloadNeighbors(image);
+            }).observe(image, {
+                attributes: true,
+                attributeFilter: ['src']
+            });
+
+            observer.unobserve(image);
+        });
+    }, {
+        rootMargin: '200px'
+    });
+
+    document.querySelectorAll(
+        '#reference-image, #viewpoints-image, #planting-image'
+    ).forEach(image => observer.observe(image));
+})();

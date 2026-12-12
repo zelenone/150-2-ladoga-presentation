@@ -2193,7 +2193,7 @@ p {
 }
 
 #concept #reference-number {
-    color: var(--color-orange);
+    color: var(--color-text);
 }
 
 #concept .reference-info h3 {
@@ -3496,4 +3496,9 @@ p {
     .hero-bottom {
         margin-top: auto;
     }
+}
+/* 04 / Цвет номера раздела референсов */
+
+#reference-number {
+    color: var(--color-text);
 }
