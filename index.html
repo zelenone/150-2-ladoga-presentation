@@ -1,0 +1,980 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Старая Ладога — ЗЕЛЕН</title>
+
+    <meta name="description" content="Концепция благоустройства территории Рюрикова подворья">
+
+    <link rel="icon" type="image/svg+xml" href="assets/brand/flower-01.svg">
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
+
+<script defer
+        src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js">
+</script>
+    <script defer src="script.js"></script>
+    
+</head>
+
+<body>
+
+    <!-- ИНДИКАТОР ПРОКРУТКИ -->
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
+    <!-- ШАПКА САЙТА -->
+
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            <img src="assets/brand/logo.svg" alt="ЗЕЛЕН">
+        </a>
+
+        <span class="header-caption">
+            Ландшафтная архитектура
+        </span>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Открыть меню"
+                aria-controls="siteMenu"
+                aria-expanded="false">
+
+            <span class="menu-label">Меню</span>
+
+<span class="menu-icon">
+    <i></i>
+    <i></i>
+</span>
+
+        </button>
+
+    </header>
+
+
+    <!-- НАВИГАЦИЯ -->
+
+    <nav class="site-menu" id="siteMenu" hidden>
+        <div class="menu-heading">
+    Содержание проекта
+</div>
+
+        <a href="#about"><span>01</span> О проекте</a>
+        <a href="#context"><span>02</span> Контекст и история</a>
+        <a href="#planning"><span>03</span> Планировочная концепция</a>
+        <a href="#concept"><span>04</span> Концептуальный образ</a>
+        <a href="#visualizations"><span>05</span> Погружение в пространство</a>
+<div class="menu-footer">
+    <span>Старая Ладога</span>
+    <span>150–2 / 2026</span>
+</div>
+    </nav>
+
+
+    <main>
+
+        <!-- ГЛАВНАЯ ОБЛОЖКА -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-media">
+
+                <img
+                    class="hero-image"
+                    src="assets/covers/cover-illustration.png"
+                    alt="Староладожская крепость на берегу Волхова"
+                    fetchpriority="high"
+                >
+
+                <div class="hero-overlay"></div>
+
+            </div>
+
+            <div class="hero-content">
+
+                <div class="hero-meta">
+                    <span>150–2 / 2026</span>
+                    <span>Ленинградская область</span>
+                </div>
+
+                <div class="hero-title">
+
+    <h1>СТАРАЯ<br>ЛАДОГА</h1>
+
+    <p>рюриково подворье</p>
+
+</div>
+
+                <div class="hero-bottom">
+
+                    <span>
+                        Концепция благоустройства<br>
+                        территории
+                    </span>
+
+                    <a href="#about"
+   class="hero-arrow"
+   aria-label="Смотреть проект">
+
+    <span>Смотреть проект</span>
+
+    <svg viewBox="0 0 48 48"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2.5">
+
+        <path d="M8 8 L40 40"/>
+        <path d="M12 40 H40 V12"/>
+
+    </svg>
+
+</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 01 / О ПРОЕКТЕ -->
+
+        <section class="section container" id="about">
+
+            <div class="section-index reveal">
+                <span>01 /</span>
+                <span>О проекте</span>
+            </div>
+
+            <div class="grid intro-grid">
+
+    <div class="span-8 intro-text reveal">
+
+        <h2>Рюриково подворье</h2>
+
+      <p class="intro-subtitle">
+    Диалог исторического контекста, природного<br>
+    ландшафта и современной архитектуры.
+</p>
+    </div>
+
+    <div class="span-4 intro-logo reveal">
+
+        <img
+            src="assets/brand/logo-ryurik.svg"
+            alt="Рюриково подворье"
+            loading="lazy"
+        >
+
+    </div>
+
+</div>
+
+            <figure class="image-frame reveal">
+
+                <img
+                    src="assets/renders/render-aerial.webp"
+                    alt="Общий вид проектируемой территории"
+                    loading="lazy"
+                >
+
+            </figure>
+            <div class="grid about-description reveal">
+
+    <div class="span-4">
+        <h3 class="about-statement">
+    Традиции в современном ландшафте
+</h3>
+    </div>
+
+    <div class="span-8 about-text">
+        <p>
+            Концепция благоустройства «Рюрикова подворья»
+            основана на бережном отношении к историческому
+            и природному контексту Старой Ладоги.
+        </p>
+
+        <p>
+            Ландшафт становится связующим элементом
+            между архитектурой, природным окружением
+            и современными сценариями отдыха, формируя
+            целостную среду с собственной идентичностью
+            и атмосферой места.
+        </p>
+    </div>
+
+</div>
+        </section>
+
+
+        <!-- 02 / КОНТЕКСТ И ИСТОРИЯ -->
+
+        <section class="section container" id="context">
+
+            <div class="section-index">
+                <span>02 /</span>
+                <span>Контекст и история</span>
+            </div>
+
+            <h2>История как основа концепции</h2>
+<!-- Местоположение и окружение -->
+
+<div class="grid location-grid">
+
+    <div class="location-text reveal">
+
+        <h3>Местоположение и окружение</h3>
+
+        <p class="location-label">
+            Ленинградская область, Старая Ладога
+        </p>
+
+        <p>
+            Территория проектирования расположена в западной части Старой Ладоги, в окружении открытых природных пространств и зелёных массивов.
+        </p>
+
+        <p>
+            Близость Староладожской крепости, исторических монастырских ансамблей и долины реки Волхов определяет культурный и ландшафтный контекст проекта.
+        </p>
+
+        <p>
+            Историческое наследие и природная идентичность места становятся основой формирования концепции благоустройства «Рюрикова подворья».
+        </p>
+
+    </div>
+
+    <div class="location-map reveal">
+
+        <img
+            src="assets/history/location-map.png"
+            alt="Ситуационный план Рюрикова подворья"
+            loading="lazy"
+        >
+
+    </div>
+
+</div>
+<!-- Исторический макет -->
+
+<div class="history-model">
+
+    <h3 class="history-heading reveal">
+        Образ крепости
+    </h3>
+
+    <figure class="image-frame history-panorama reveal">
+        <img
+            src="assets/history/historical-model-01.png"
+            alt="Исторический макет Старой Ладоги"
+            loading="lazy"
+        >
+    </figure>
+
+    <div class="grid history-model-grid">
+
+        <div class="span-6 history-model-text reveal">
+
+            <h4>
+                Исторический образ как основа проекта
+            </h4>
+
+            <p>
+                Исторический макет отражает композиционные
+                принципы древнерусской крепости:
+                выраженный внешний контур, систему
+                доминант в виде башен и чёткую
+                иерархию путей.
+            </p>
+
+            <p>
+                Их интерпретация легла в основу
+                архитектурно-ландшафтной композиции
+                «Рюрикова подворья».
+            </p>
+
+        </div>
+
+        <figure class="span-6 image-frame reveal">
+            <img
+                src="assets/history/historical-model-02.png"
+                alt="Исторический макет, второй ракурс"
+                loading="lazy"
+            >
+        </figure>
+
+    </div>
+
+</div>
+<!-- Исторические планы -->
+
+
+<div class="history-fortresses">
+
+    <h3 class="history-heading reveal">
+        Принципы формообразования
+    </h3>
+
+    <div class="fortress-grid">
+
+        <figure class="fortress-item reveal">
+            <div class="fortress-visual">
+                <img class="fortress-base"
+                     src="assets/history/fortress-01.png"
+                     alt="Петропавловская крепость"
+                     loading="lazy">
+                <img class="fortress-outline"
+                     src="assets/history/fortress-01-outline.png"
+                     alt=""
+                     aria-hidden="true">
+            </div>
+            <figcaption>
+                <strong>Петропавловская крепость</strong>
+                <span>Исторический план</span>
+            </figcaption>
+        </figure>
+
+        <figure class="fortress-item reveal">
+            <div class="fortress-visual">
+                <img class="fortress-base"
+                     src="assets/history/fortress-02.png"
+                     alt="Крепость Орешек"
+                     loading="lazy">
+                <img class="fortress-outline"
+                     src="assets/history/fortress-02-outline.png"
+                     alt=""
+                     aria-hidden="true">
+            </div>
+            <figcaption>
+                <strong>Крепость Орешек</strong>
+                <span>План XIV–XVIII вв.</span>
+            </figcaption>
+        </figure>
+
+        <figure class="fortress-item reveal">
+            <div class="fortress-visual">
+                <img class="fortress-base"
+                     src="assets/history/fortress-03.png"
+                     alt="Старая Ладога"
+                     loading="lazy">
+                <img class="fortress-outline"
+                     src="assets/history/fortress-03-outline.png"
+                     alt=""
+                     aria-hidden="true">
+            </div>
+            <figcaption>
+                <strong>Старая Ладога</strong>
+                <span>Исторический план крепости</span>
+            </figcaption>
+        </figure>
+
+        <figure class="fortress-item reveal">
+            <div class="fortress-visual">
+                <img class="fortress-base"
+                     src="assets/history/fortress-04.png"
+                     alt="Старая Ладога, исторический план"
+                     loading="lazy">
+                <img class="fortress-outline"
+                     src="assets/history/fortress-04-outline.png"
+                     alt=""
+                     aria-hidden="true">
+            </div>
+            <figcaption>
+                <strong>Старая Ладога</strong>
+                <span>План VIII–X вв.</span>
+            </figcaption>
+        </figure>
+
+    </div>
+
+</div>
+<div class="formation-block reveal">
+
+    <h3 class="history-heading">
+    От истории к проекту
+</h3>
+
+    <div class="formation-grid">
+
+        <div class="formation-map">
+
+    <img class="formation-original"
+         src="assets/history/formation-principles.png"
+         alt="Принципы формирования территории">
+
+    <img class="formation-layer" data-layer="contour"
+         src="assets/history/formation-contour.png"
+         alt="">
+
+    <img class="formation-layer" data-layer="nodes"
+         src="assets/history/formation-nodes.png"
+         alt="">
+
+    <img class="formation-layer" data-layer="routes"
+         src="assets/history/formation-paths.png"
+         alt="">
+
+    <img class="formation-layer" data-layer="axis"
+         src="assets/history/formation-axis.png"
+         alt="">
+
+</div>
+
+        <div class="formation-legend">
+<div class="interaction-hint">
+    <svg class="hint-icon"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.5"
+         stroke-linejoin="round"
+         aria-hidden="true">
+        <path d="M3 3L21 10L13 13L10 21L3 3Z"/>
+    </svg>
+
+    <span class="hint-desktop">
+        Наведите на пункт для отображения схемы
+    </span>
+
+    <span class="hint-mobile">
+        Нажмите на пункт для отображения схемы
+    </span>
+</div>
+            <button class="formation-item" data-layer="contour">
+                <span>01 /</span>
+                <div>
+                    <strong>Контур крепости</strong>
+                    <p>Главный прогулочный маршрут,
+                    объединяющий функциональные зоны.</p>
+                </div>
+            </button>
+
+            <button class="formation-item" data-layer="nodes">
+                <span>02 /</span>
+                <div>
+                    <strong>Башни и бастионы</strong>
+                    <p>Основные точки притяжения
+                    и центры активности.</p>
+                </div>
+            </button>
+
+            <button class="formation-item" data-layer="routes">
+                <span>03 /</span>
+                <div>
+                    <strong>Внутренняя сеть улиц</strong>
+                    <p>Система главных и второстепенных
+                    прогулочных маршрутов.</p>
+                </div>
+            </button>
+
+            <button class="formation-item" data-layer="axis">
+                <span>04 /</span>
+                <div>
+                    <strong>Главная композиционная ось</strong>
+                    <p>Связующий элемент территории,
+                    объединяющий ключевые пространства.</p>
+                </div>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+
+        <!-- 03 / ПЛАНИРОВОЧНАЯ КОНЦЕПЦИЯ -->
+
+        <section class="section container" id="planning">
+
+            <div class="section-index">
+                <span>03 /</span>
+                <span>Планировочная концепция</span>
+            </div>
+
+            <h2 class="reveal">Организация пространства</h2>
+<div class="planning-interactive reveal">
+
+    <div class="planning-map">
+
+        <img class="planning-image is-active"
+             data-plan="masterplan"
+             src="assets/plans/masterplan-upper.png"
+             alt="Генеральный план">
+
+        <img class="planning-image"
+             data-plan="buildings"
+             src="assets/plans/buildings-roads.png"
+             alt="Здания и дороги">
+
+        <img class="planning-image"
+             data-plan="zoning"
+             src="assets/plans/functional-zoning.png"
+             alt="Функциональное зонирование">
+
+    </div>
+
+    <div class="planning-list">
+<div class="interaction-hint">
+
+    <svg class="hint-icon"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.5"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+        <path d="M4 4L11 21L13.5 13.5L21 11L4 4Z"/>
+    </svg>
+
+    <span class="hint-desktop">
+        Наведите на пункт для отображения схемы
+    </span>
+
+    <span class="hint-mobile">
+        Нажмите на пункт для отображения схемы
+    </span>
+
+</div>
+        <button type="button" class="planning-item"
+        data-target="zoning">
+    <span class="planning-number">01 /</span>
+    <div>
+        <h3>Функциональное зонирование</h3>
+        <p>Распределение территории
+           в соответствии со сценариями
+           использования пространства.</p>
+    </div>
+</button>
+
+<button type="button" class="planning-item"
+        data-target="buildings">
+    <span class="planning-number">02 /</span>
+    <div>
+        <h3>Здания и дороги</h3>
+        <p>Размещение архитектурных объектов
+           и организация транспортных
+           и пешеходных связей.</p>
+    </div>
+</button>
+
+<button type="button" class="planning-item is-active"
+        data-target="masterplan">
+    <span class="planning-number">03 /</span>
+    <div>
+        <h3>Генеральный план</h3>
+        <p>Целостная планировочная структура,
+           объединяющая архитектуру,
+           озеленение и благоустройство.</p>
+    </div>
+</button>
+
+    </div>
+
+</div>
+<div class="axonometry-section reveal">
+
+    <h3>Пространственный образ территории</h3>
+
+    <div class="comparison-viewer">
+
+        <img class="comparison-base"
+            src="assets/plans/axonometry-01.png"
+            alt="Проектная аксонометрия">
+
+        <img class="comparison-render"
+            src="assets/plans/axonometry-render.png"
+            alt="Визуализация территории">
+
+        <div class="comparison-divider">
+            <div class="comparison-handle">
+                <span>‹</span>
+                <span>›</span>
+            </div>
+        </div>
+
+        <input class="comparison-range"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="Сравнение аксонометрии и визуализации">
+
+    </div>
+
+<div class="comparison-hint">
+    <svg width="20" height="16" viewBox="0 0 24 16"
+         fill="none" stroke="currentColor"
+         stroke-width="1.2" stroke-linecap="round"
+         stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 8H21 M7 4L3 8L7 12 M17 4L21 8L17 12"/>
+    </svg>
+    <span>Перемещайте ползунок для сравнения</span>
+</div>
+
+<div class="grid about-description reveal">
+    <div class="span-4">
+        <h3 class="about-statement">
+            От исторического образа к современной среде
+        </h3>
+    </div>
+
+    <div class="span-8 about-text">
+        <p>
+            Принципы организации исторических поселений
+            переосмыслены в современной планировочной
+            структуре территории.
+        </p>
+
+        <p>
+            Архитектура, система маршрутов и ландшафтное
+            наполнение формируют единый ансамбль,
+            объединяющий традиции места и современные
+            сценарии отдыха.
+        </p>
+    </div>
+</div>
+
+</div>
+        </section>
+
+
+        <!-- 04 / Концептуальный образ -->
+
+<section class="section container" id="concept">
+
+    <div class="section-index reveal">
+        <span>04 /</span>
+        <span>Концептуальный образ</span>
+    </div>
+
+    <!-- Заголовок раздела -->
+
+    <div class="grid concept-heading reveal">
+        <div class="span-7">
+            <h2>Природа и характер места</h2>
+        </div>
+
+        <div class="span-5 concept-intro">
+            <p>
+                Ландшафтная эстетика, основанная
+                на природной идентичности и культурных
+                традициях Старой Ладоги.
+            </p>
+        </div>
+    </div>
+
+    <!-- Основная композиция -->
+
+    <div class="grid reference-feature reveal">
+
+        <div class="span-3 reference-info">
+
+            <div class="reference-counter">
+                <span id="reference-number">01</span>
+                <span>/ 06</span>
+            </div>
+
+            <h3 id="reference-title">
+                Природная идентичность
+            </h3>
+
+            <p id="reference-description">
+                Образы северной природы, характерные
+                для Старой Ладоги: берёзовые рощи,
+                луговые пространства и стога сена.
+            </p>
+
+            <div class="reference-controls">
+
+                <button class="reference-arrow"
+                        id="reference-prev"
+                        type="button"
+                        aria-label="Предыдущая фотография">
+                    <svg viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor"
+                         stroke-width="1.2">
+                        <path d="M20 12H4 M11 5L4 12L11 19"/>
+                    </svg>
+                </button>
+
+                <button class="reference-arrow"
+                        id="reference-next"
+                        type="button"
+                        aria-label="Следующая фотография">
+                    <svg viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor"
+                         stroke-width="1.2">
+                        <path d="M4 12H20 M13 5L20 12L13 19"/>
+                    </svg>
+                </button>
+
+                <span class="reference-photo-counter"
+                      id="reference-photo-counter">
+                    01 / 06
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="span-9 reference-main">
+
+            <img id="reference-image"
+                 src="assets/references/nature/nature-01.webp"
+                 alt="Природная идентичность"
+                 loading="lazy">
+
+        </div>
+
+    </div>
+
+    <!-- Навигация по тематикам -->
+
+    <div class="reference-navigation reveal"
+         id="reference-navigation">
+
+        <!-- Карточки формируются через JavaScript -->
+
+    </div>
+
+</section>
+
+
+        <!-- 05 / Проектные визуализации -->
+
+<section class="section container" id="visualizations">
+
+    <div class="section-index reveal">
+        <span>05 /</span>
+        <span>Проектные визуализации</span>
+    </div>
+
+    <div class="grid visualization-heading reveal">
+        <div class="span-7">
+            <h2>Пространство в деталях</h2>
+        </div>
+
+        <div class="span-5 visualization-intro">
+            <p>Образ будущей территории через архитектуру, природное окружение и сценарии отдыха.</p>
+        </div>
+    </div>
+
+    <div class="viewpoints-section reveal">
+
+        <h3>Прогулка по территории</h3>
+
+        <div class="grid viewpoints-grid">
+
+            <div class="span-4 viewpoints-map-column">
+
+                <div class="viewpoints-map" id="viewpoints-map">
+
+                    <img
+                        src="assets/plans/viewpoints.png"
+                        alt="Генеральный план с точками обзора"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="viewpoints-hint">
+                    <svg width="16" height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.4">
+                        <path d="M4 3L11 21L14 14L21 11Z"/>
+                    </svg>
+
+                    <span>Выберите точку обзора на плане</span>
+                </div>
+
+            </div>
+
+            <div class="span-8 viewpoints-gallery">
+
+                <div class="viewpoints-render">
+
+                    <img
+                        id="viewpoints-image"
+                        src="assets/renders/render-01.webp"
+                        alt="Ракурс 01"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="viewpoints-toolbar">
+
+                    <div class="viewpoints-counter">
+                        <span>Ракурс</span>
+                        <span id="viewpoints-number">01</span>
+                        <span class="viewpoints-total">/ 10</span>
+                    </div>
+
+                    <div class="viewpoints-controls">
+
+                        <button class="viewpoints-arrow"
+                            id="viewpoints-prev"
+                            type="button"
+                            aria-label="Предыдущий ракурс">
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M20 12H4 M11 5L4 12L11 19"/>
+                            </svg>
+                        </button>
+
+                        <button class="viewpoints-arrow"
+                            id="viewpoints-next"
+                            type="button"
+                            aria-label="Следующий ракурс">
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M4 12H20 M13 5L20 12L13 19"/>
+                            </svg>
+                        </button>
+
+                    </div>
+
+                </div>
+                <div class="viewpoints-caption" aria-live="polite">
+    <h4 id="viewpoints-title">
+        Главная композиционная ось
+    </h4>
+
+    <p id="viewpoints-description">
+        Перспектива прогулочного маршрута,
+        объединяющего архитектуру и ландшафт.
+    </p>
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+<!-- 05.2 / ХАРАКТЕР ОЗЕЛЕНЕНИЯ -->
+
+<div class="planting-section reveal">
+
+    <h3>Характер озеленения</h3>
+
+    <p class="planting-intro">
+        Вариативность цветовой палитры
+        растительных композиций.
+    </p>
+
+    <div class="planting-render">
+        <img id="planting-image"
+             src="assets/variants/render-05-01.webp"
+             alt="Вариант озеленения 01"
+             loading="lazy">
+    </div>
+
+    <div class="planting-options"
+         id="planting-options">
+    </div>
+    <div class="planting-caption" aria-live="polite">
+    <h4 id="planting-title">Природная гамма</h4>
+
+    <p id="planting-description">
+        Сдержанная зелёная палитра с акцентом
+        на фактуру хвойных растений и декоративных злаков.
+    </p>
+</div>
+
+</div>
+<!-- 05.3 / ВНУТРИ ЛАНДШАФТА -->
+
+<div class="panorama-section reveal">
+
+    <h3>Внутри ландшафта</h3>
+
+    <p class="panorama-intro">
+        Возможность почувствовать масштаб пространства
+        и атмосферу будущей территории.
+    </p>
+
+    <div id="panorama-viewer"></div>
+
+    <div class="panorama-hint">
+        <svg width="16" height="16"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.4">
+            <path d="M4 3L11 21L14 14L21 11Z"/>
+        </svg>
+
+        <span>
+            Перемещайте изображение для обзора пространства
+        </span>
+    </div>
+
+</div>
+</section>
+
+    </main>
+
+
+    <!-- ПОДВАЛ -->
+
+<footer class="project-footer">
+
+    <div class="container">
+
+        <div class="footer-bottom">
+
+            <a class="footer-brand"
+                href="https://zelen.one"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <img src="assets/brand/logo.svg" alt="ЗЕЛЕН">
+
+            </a>
+
+            <span class="footer-speciality">
+                Ландшафтная архитектура
+            </span>
+
+            <a class="footer-link"
+                href="https://zelen.one"
+                target="_blank"
+                rel="noopener noreferrer">
+                zelen.one ↗
+            </a>
+
+        </div>
+
+        <div class="footer-details">
+
+            <span>© ЗЕЛЕН, 2026</span>
+
+            <span>Рюриково подворье / 150–2 / 2026</span>
+
+            <a class="footer-back" href="#home">
+                В начало ↑
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
