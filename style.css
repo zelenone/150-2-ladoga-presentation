@@ -3401,3 +3401,80 @@ p {
         font-size: 16px;
     }
 }
+/* ФИНАЛЬНАЯ АДАПТАЦИЯ ОБЛОЖКИ */
+
+/* Планшеты и телефоны */
+
+@media (max-width: 1366px) and (hover: none),
+       (max-width: 1024px) {
+
+    .hero-content {
+        justify-content: flex-start;
+    }
+
+    .hero-title {
+        position: relative;
+        top: auto;
+        padding-block: 0;
+        margin-top: 32px;
+    }
+
+    .hero-meta {
+        font-size: 11px;
+        gap: 12px;
+    }
+
+    .hero-bottom {
+        margin-top: auto;
+    }
+
+    .hero-image {
+        object-position: 70% bottom;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 768px) {
+
+    .hero-content {
+        padding-top: 24px;
+    }
+
+    .hero-title {
+        margin-top: 32px;
+    }
+
+    .hero-title h1 {
+        font-size: clamp(36px, 11vw, 76px);
+        line-height: 0.98;
+    }
+
+    .hero-title p {
+        font-size: clamp(18px, 5vw, 24px);
+        margin-top: 16px;
+    }
+
+    .hero-meta {
+        font-size: 10px;
+    }
+
+    .hero-meta span:last-child {
+        text-align: right;
+    }
+
+    .hero-media {
+        top: 28%;
+        opacity: 0.8;
+    }
+
+    .hero-image {
+        object-fit: cover;
+        object-position: 70% bottom;
+    }
+
+    .hero-bottom {
+        font-size: 10px;
+        gap: 12px;
+    }
+}
