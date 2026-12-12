@@ -3478,3 +3478,22 @@ p {
         gap: 12px;
     }
 }
+/* Корректировка обложки на iPad */
+
+@media (min-width: 769px) and
+       (hover: none) and (pointer: coarse) {
+
+    .hero-content {
+        justify-content: flex-start;
+    }
+
+    .hero-title {
+        top: 0;
+        padding-block: 0;
+        margin-top: 28px;
+    }
+
+    .hero-bottom {
+        margin-top: auto;
+    }
+}
