@@ -2820,7 +2820,7 @@ p {
     }
 }
 
-}
+
 /* 04 / Корректировка цветовых акцентов */
 
 #concept #reference-number {
@@ -3501,4 +3501,50 @@ p {
 
 #reference-number {
     color: var(--color-text);
+}
+/* ========================================
+   05.4 / ЛАНДШАФТ В ДВИЖЕНИИ
+======================================== */
+
+.project-video-section {
+    margin-top: 80px;
+}
+
+.project-video-section h3 {
+    font-size: clamp(24px, 2.5vw, 40px);
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.project-video-intro {
+    margin-top: 16px;
+    margin-bottom: 32px;
+    font-size: clamp(14px, 1.1vw, 18px);
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+.project-video-frame {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--color-text);
+}
+
+.project-video-frame video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .project-video-section {
+        margin-top: 48px;
+    }
+
+    .project-video-intro {
+        margin-bottom: 24px;
+        font-size: 16px;
+    }
 }

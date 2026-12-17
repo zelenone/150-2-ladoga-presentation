@@ -939,3 +939,55 @@ document.addEventListener('click', event => {
         '#reference-image, #viewpoints-image, #planting-image'
     ).forEach(image => observer.observe(image));
 })();
+/* ========================================
+   05.4 / ВОСПРОИЗВЕДЕНИЕ ВИДЕО
+======================================== */
+
+(() => {
+    const video = document.querySelector('#project-video');
+
+    if (!video) return;
+
+    video.muted = true;
+
+    function loadVideo() {
+        if (!video.hasAttribute('src')) {
+            video.src = video.dataset.src;
+            video.load();
+        }
+    }
+
+    if (!('IntersectionObserver' in window)) {
+        loadVideo();
+        return;
+    }
+
+    const preloadObserver = new IntersectionObserver(entries => {
+        if (entries[0].isIntersecting) {
+            loadVideo();
+            preloadObserver.disconnect();
+        }
+    }, {
+        rootMargin: '600px'
+    });
+
+    preloadObserver.observe(video);
+
+    const playbackObserver = new IntersectionObserver(entries => {
+        if (entries[0].isIntersecting) {
+            loadVideo();
+
+            if (!window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            ).matches) {
+                video.play().catch(() => {});
+            }
+        } else {
+            video.pause();
+        }
+    }, {
+        threshold: 0.3
+    });
+
+    playbackObserver.observe(video);
+})();
